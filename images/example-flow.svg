@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 304" width="760" height="304" role="img" aria-label="Good data flows to Kafka, failed data is kept for review" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b7280"/></marker>
+    <marker id="fail" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c93535"/></marker>
+  </defs>
+  <rect width="760" height="304" rx="8" fill="#ffffff"/>
+  <text x="24" y="32" font-size="15" font-weight="600" fill="#1f2328">Good data flows to Kafka, failed data is kept for review</text>
+  <g fill="none" stroke="#6b7280" stroke-width="1.25">
+    <path d="M200 100H292" marker-end="url(#ok)"/>
+    <path d="M468 100H560" marker-end="url(#ok)"/>
+    <rect x="24" y="64" width="176" height="72" rx="8"/>
+    <rect x="292" y="64" width="176" height="72" rx="8"/>
+    <rect x="560" y="64" width="176" height="72" rx="8"/>
+    <rect x="292" y="208" width="176" height="72" rx="8"/>
+  </g>
+  <g fill="none" stroke="#c93535" stroke-width="1.25">
+    <path d="M380 136V208" marker-end="url(#fail)"/>
+    <path d="M648 136V244H468" marker-end="url(#fail)"/>
+  </g>
+  <g text-anchor="middle" font-weight="600" fill="#1f2328">
+    <text x="112" y="96">GetSFTP</text>
+    <text x="380" y="96">ConvertRecord</text>
+    <text x="648" y="96">PublishKafka</text>
+    <text x="380" y="240">PutFile</text>
+  </g>
+  <g text-anchor="middle" font-size="11.5" fill="#59636e">
+    <text x="112" y="116">Collect CSV files</text>
+    <text x="380" y="116">Convert CSV to JSON</text>
+    <text x="648" y="116">Send to a Kafka topic</text>
+    <text x="380" y="260">Save failed data</text>
+    <text x="246" y="90">success</text>
+    <text x="514" y="90">success</text>
+  </g>
+  <g font-size="11.5" fill="#59636e">
+    <text x="390" y="176">failure</text>
+    <text x="658" y="176">failure</text>
+  </g>
+</svg>
