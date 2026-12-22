@@ -43,3 +43,8 @@ Data that fails a step is saved separately, so someone can check it and send it 
 - Heavy calculations, large joins or aggregations over time windows
 - Long-term storage: NiFi moves data and does not serve as a database
 - Running general application logic
+
+## NiFi versions
+
+- [NiFi 1](nifi-1.md)
+- [NiFi 2](nifi-2.md)
